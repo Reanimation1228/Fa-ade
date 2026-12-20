@@ -1,0 +1,6 @@
+{
+  "name": "FAÇADE",
+  "description": "First-person survival horror aboard a powerless derelict spaceship. Find five real crewmates while shape-shifting mimics imitate their voices and movements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
